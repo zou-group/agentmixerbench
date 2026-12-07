@@ -3,10 +3,10 @@
 :HL["/agentmixerbench/_next/static/media/57be62871fd5a9d8-s.p.3pdyam24sfynp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/agentmixerbench/_next/static/media/6873f4f49904bdbd-s.p.2adce56gso3ku.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/agentmixerbench/_next/static/media/a05d5656aab38bb2-s.p.42r14_4q5vmfj.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/agentmixerbench/_next/static/chunks/2oqhll8c8yngy.css","style"]
+:HL["/agentmixerbench/_next/static/chunks/0d-n6gdcagka2.css","style"]
 :HL["/agentmixerbench/_next/static/chunks/1gly-f_lvewp0.css","style"]
 :HL["/agentmixerbench/_next/static/chunks/3s6-viq1lbva1.css","style"]
-:HL["/agentmixerbench/_next/static/chunks/3gveewaaz5vba.css","style"]
+:HL["/agentmixerbench/_next/static/chunks/3s6kgvc9b7-do.css","style"]
 :HL["/agentmixerbench/_next/static/chunks/1k3j7d42dhk2e.css","style"]
 :HL["/agentmixerbench/robots/r01.webp","image"]
 :HL["/agentmixerbench/robots/r03.webp","image"]
@@ -21,4 +21,4 @@
 :HL["/agentmixerbench/robots/e01.webp","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"benchmark","h":96,"c":"$Q2"}]]
-0:{"b":"FJO5Ms61xCDZcfXD15dTN","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"CxM3WJeFmSLtgSbDvOXxj","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
