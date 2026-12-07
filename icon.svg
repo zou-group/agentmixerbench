@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-2 0 104 104">
+<style>.b{fill:#0e1117}@media (prefers-color-scheme:dark){.b{fill:#e2e6ed}}</style>
+<path fill="#3b8ddf" d="M20 4H50A18 18 0 0 1 68 22V40A18 18 0 0 1 50 58H20A18 18 0 0 1 2 40V22A18 18 0 0 1 20 4ZM10 44L34 56L4 74Z"/>
+<path fill="#d47a2c" d="M50 36H80A18 18 0 0 1 98 54V72A18 18 0 0 1 80 90H50A18 18 0 0 1 32 72V54A18 18 0 0 1 50 36ZM90 74L96 100L64 88Z"/>
+<path class="b" d="M50 36H68V40A18 18 0 0 1 50 58H32V54A18 18 0 0 1 50 36Z"/>
+</svg>
